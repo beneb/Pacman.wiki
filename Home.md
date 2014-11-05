@@ -1,0 +1,1 @@
+Auf den folgenden Seiten wollen wir versuchen kurze fachliche oder technische Erläuterungen zu diversen Themen behandeln.
